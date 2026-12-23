@@ -5,7 +5,7 @@ const T=[
 ["Clay","Enrichment and signal orchestration","Waterfall enrichment, scoring, signal cards"],
 ["Apollo","Contact and company data","Source inside Clay; prospecting lists"],
 ["Make.com","Workflow automation","Connects forms, CRM, Clay, email, LLM, Slack"],
-["Email automation","Nurture and outreach sequences","Partner onboarding, event follow-up, newsletters"],
-["LLM (Claude or similar)","Drafting, summarising, classifying","Content, signal cards, meeting insights, digests"],
+["user.com","Nurture and outreach sequences","Partner onboarding, event follow-up, newsletters"],
+["Claude","Drafting, summarising, classifying","Content, signal cards, meeting insights, digests"],
 ["Meeting recorder","Transcripts of sales calls","Input for the insight library"],
-["Canva / Figma","Design","Sheets, decks, carousels, simple video"]];
+["Figma","Design","Sheets, decks, carousels, + sth for simple videos"]];
