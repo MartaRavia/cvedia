@@ -52,58 +52,9 @@ nav button.q{border-color:#ea013a;color:#ea013a}nav button.q.on{background:#ea01
 .pill{background:#1E3A5F!important;color:#EBEEF1!important}.tr{display:grid;grid-template-columns:230px 1fr;gap:10px;align-items:center;margin-bottom:6px;font-size:13px}.cells{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;grid-auto-flow:row}.cells .bar{grid-row:1}.cells .h{grid-row:1;text-align:center;color:var(--mu);font-size:12px}.ed textarea{width:100%;min-height:360px;background:#0A1626;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:12px;font-family:monospace;font-size:13px}</style></head><body>
 <header><h1>Marta at <span style="color:var(--ac)">CVEDIA</span> &middot; my first 6 months as the first marketer</h1>
 <p>Let's do go-to-market like a pro! Seven motions that run in parallel and feed each other.</p></header>
-<nav id="nav"></nav><main id="app"></main><footer style="padding:20px 40px;color:var(--mu);font-size:13px;border-top:1px solid var(--line)">All tools and workflows are proposals, human-in-the-loop by design.</footer><script src="automations.js"></script>
+<nav id="nav"></nav><main id="app"></main><footer style="padding:20px 40px;color:var(--mu);font-size:13px;border-top:1px solid var(--line)">All tools and workflows are proposals, human-in-the-loop by design.</footer><script src="motions.js"></script><script src="timeline.js"></script><script src="automations.js"></script><script src="weekly.js"></script><script src="tools.js"></script><script src="questions.js"></script>
 <script>
-const M=[
-{id:0,n:"Foundation: ICP, messaging, lead playbook",c:"#475569",s:"One shared definition of a good lead, a segment, and a message.",
- tl:[[1,3,"Listen + define + playbook"],[4,6,"Refine from data"]],
- del:["Lead and partner audit (12 months of leads, source, outcome)","ICPs for partners and for end users, 2-3 priority segments","Value proposition + messaging house by ICP","Lead playbook: lifecycle stages, scoring, routing, SLAs, rejection reasons"],
- ws:["Workshop 1: What is a good lead?","Workshop 2: ICP and priority segments","Workshop 3: Value proposition and messaging","Workshop 4: Lifecycle rules with sales"],
- kpi:["Agreed definitions signed off by sales, product, leadership","% leads with a defined owner and stage"],
- wf:["lead","enrich"]},
-{id:1,n:"Partner-led motion",c:"#00b42a",s:"Make integrators, distributors and VMS partners able to sell CVEDIA without us in the room.",
- tl:[[1,2,"Audit + tiers"],[3,4,"Kits + onboarding"],[5,6,"Co-marketing"]],
- del:["Partner tiers: strategic / active / long-tail","Onboarding path: what we do, who to sell to, how to demo, how to register a deal","Enablement kit per ICP and per platform (Milestone, Nx, Genetec)","Proof-of-concept template: test on the customer's own footage","Co-marketing calendar with top partners"],
- ws:["Partner advisory call (4-6 partners) before launch","Sales + support session on partner questions"],
- kpi:["Pipeline from top-tier partners","Partners using the kit in a deal","Time to first deal for new partners"],
- wf:["partner","lead"]},
-{id:2,n:"Content and sales enablement engine (AI)",c:"#2c60ff",s:"Create once, reuse everywhere; AI drafts, a human directs and checks.",
- tl:[[1,2,"Core assets"],[3,4,"Battle cards, decks"],[5,6,"AI repurposing flow"]],
- del:["Spec sheets, brochures, web pages, demo videos for software and AI appliances (VMS plugins for Milestone XProtect, Nx Witness, Hanwha WAVE; AI Appliance; CVEDIA-RT SDK)","Story asset: 'Proactive + reactive' - synthetic data prepares models, active learning (report, retrain, redeploy in days) closes the loop","Case studies from customer interviews","Battle cards and pitch decks","Message library and brand voice guide used as AI context"],
- ws:["Engineer review slot: fast accuracy check on all technical claims"],
- kpi:["Assets per month vs. reuse rate","Sales/partner use of assets","Time from interview to published asset"],
- wf:["content","meeting"]},
-{id:3,n:"Demand generation and lead ops",c:"#00A3FF",s:"Campaigns that bring qualified leads and follow them through the CRM with sales.",
- tl:[[2,3,"Scoring + routing"],[4,4,"Campaigns + nurture"],[5,6,"Automation"]],
- del:["Campaigns per ICP with one offer each (e.g., false-alarm audit on your own footage)","Nurture sequences by ICP and partner tier","Scoring: fit vs. engagement, reviewed against real conversions","Funnel and SLA dashboard"],
- ws:["Monthly lead-quality review with sales (rejected leads)"],
- kpi:["Speed to first touch","Lead to qualified rate","Pipeline created by source and partner"],
- wf:["lead","intent","enrich"]},
-{id:4,n:"Events: ISC West, GSX, Intersec, webinars",c:"#ea013a",s:"Every event turns into pipeline, not just badge scans.",
- tl:[[1,2,"Calendar + budget"],[3,4,"Prep + assets"],[5,6,"Follow-up engine"]],
- del:["Event calendar with goals, budget, target accounts and partners","Booth assets, demo flow, appliance showcase","Pre-event outreach to target accounts and partners","Follow-up playbook: same-week email, task for owner, 30-day nurture"],
- ws:["Pre-event briefing with sales and partners","Post-event debrief: leads, quality, lessons"],
- kpi:["Meetings booked before the event","Leads to qualified to pipeline","Cost per qualified lead"],
- wf:["event","lead"]},
-{id:5,n:"Digital, social and thought leadership",c:"#1257CA",s:"Own the voice: LinkedIn (including executive), website, SEO, email.",
- tl:[[1,2,"Web + SEO audit"],[2,4,"LinkedIn + exec voice"],[4,6,"Email + SEO cadence"]],
- del:["Website and SEO audit; fix top pages for integrators and end users","Executive LinkedIn programme: 2-3 posts a week from real insights","Email newsletter for partners and integrators","Short video clips and carousels from demos and case studies"],
- ws:["Executive voice session: capture opinions and stories"],
- kpi:["Qualified inbound from organic and social","Partner/integrator audience growth","Engagement from target accounts"],
- wf:["meeting","content"]},
-{id:6,n:"Competitive and market intelligence",c:"#8B949E",s:"Know what Milestone, Nx and AI-native vendors are doing, and tell sales and product.",
- tl:[[1,1,"Baseline"],[2,6,"Weekly digest to sales and product"]],
- del:["Battle cards: Milestone/BriefCam, Nx AI Manager, Spot AI, Ambient.ai and others","Positioning map and update cadence","Partner-dependency view: where partners are also competitors"],
- ws:["Quarterly positioning review with product and sales"],
- kpi:["Battle-card use in deals","Win/loss notes captured","Positioning changes shipped"],
- wf:["intel"]},
-{id:7,n:"Customer and internal listening",c:"#C9D1D9",s:"Hear the problems first; use customers' own words in messaging.",
- tl:[[1,2,"Interviews R1-2"],[4,4,"Partner panel"],[6,6,"R3 + review"]],
- del:["8-10 internal interviews (sales, product, support)","10-12 partner and end-user interviews","Insight library tagged by ICP and objection","Round 3 re-interviews on the new kits and process"],
- ws:["Workshop 6: Results review and next-half roadmap"],
- kpi:["Interviews completed","Quotes and objections used in assets"],
- wf:["meeting"]}
-];
+M.forEach(m=>m.tl=(typeof TIMELINE!=="undefined"&&TIMELINE[m.id])||[]);
 const AUTO_DEFAULT=(typeof AUTOMATIONS_TEXT!=='undefined')?AUTOMATIONS_TEXT:'';
 function parseAuto(txt){const out=[];let cur=null;txt.split('\n').forEach(l=>{l=l.trim();if(!l)return;
  if(l[0]==='#'){const p=l.slice(1).split('|').map(s=>s.trim());cur={t:p[0],d:p[1]||'',m:(p[2]||'').split(',').map(s=>parseInt(s)).filter(n=>!isNaN(n)),s:[],note:''};out.push(cur)}
@@ -112,15 +63,6 @@ function parseAuto(txt){const out=[];let cur=null;txt.split('\n').forEach(l=>{l=
 function autoText(){try{return localStorage.getItem('cvediaAuto')||AUTO_DEFAULT}catch(e){return AUTO_DEFAULT}}
 let AUTO=parseAuto(autoText());
 function wfFor(id){return AUTO.filter(w=>w.m.includes(id))}
-const T=[
-["CRM","Pipedrive (confirmed CVEDIA CRM)","Single source of truth: persons, organisations, deals; partner label on every record"],
-["Clay","Enrichment and signal orchestration","Waterfall enrichment, scoring, signal cards"],
-["Apollo","Contact and company data","Source inside Clay; prospecting lists"],
-["Make.com","Workflow automation","Connects forms, CRM, Clay, email, LLM, Slack"],
-["Email automation","Nurture and outreach sequences","Partner onboarding, event follow-up, newsletters"],
-["LLM (Claude or similar)","Drafting, summarising, classifying","Content, signal cards, meeting insights, digests"],
-["Meeting recorder","Transcripts of sales calls","Input for the insight library"],
-["Canva / Figma","Design","Sheets, decks, carousels, simple video"]];
 const nav=document.getElementById('nav'),app=document.getElementById('app');
 const tabs=[["Overview","ov"],["Timeline","tl"],["Weekly rhythm","wk"],["Automations","au"],["Tool stack","tk"],["Questions","q"]];
 let tab="ov";
@@ -139,14 +81,6 @@ function applyAuto(){const v=document.getElementById('edt').value;try{localStora
 function copyAuto(){navigator.clipboard.writeText(document.getElementById('edt').value)}
 function resetAuto(){try{localStorage.removeItem('cvediaAuto')}catch(e){}AUTO=parseAuto(AUTO_DEFAULT);au()}
 function tk(){app.innerHTML=`<div class="panel"><h2>Proposed tool stack</h2><div class="sub">Final choices depend on existing CVEDIA systems and budget.</div><table><tr><th>Tool</th><th>Role</th><th>Used for</th></tr>${T.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table><div class="note">Pipedrive is CVEDIA's CRM. Email tool, meeting recorder and design tools are proposals to confirm.</div></div>`}
-const WEEK=[
-{d:"Monday",t:"Plan + lead ops",b:[["09:00","Weekly planning, dashboard, SLA check","","0,3"],["10:00","Deep work: playbook, routing, automations","deep","0,3"],["14:00","Sales follow-up: rejected leads, routing fixes","","3"]]},
-{d:"Tuesday",t:"Team + partners",b:[["10:00-11:30","Team meeting + workshop (1.5 h)","team","0"],["13:00","Partner calls, deal registration","","1"],["15:00","Partner kit work","deep","1"]]},
-{d:"Wednesday",t:"Content day",b:[["09:00","Deep work: drafts with AI, case studies, spec sheets","deep","2,5"],["13:00","Engineer fact-check slot, edits, publish","","2"],["15:30","Schedule posts and emails","","5"]]},
-{d:"Thursday",t:"Listening + events",b:[["09:30","Customer / partner interviews, call review","","7"],["11:30","Insights to library and post ideas","","7,5"],["14:00","Event or campaign block (alternates)","deep","4,3"]]},
-{d:"Friday",t:"Intel + review",b:[["09:30","Competitive digest, battle card update","","6"],["11:00","Reporting and retro: what worked","","0,3"],["13:30","Plan next week, set 3 priorities","","0"]]}];
-const PRI=[["Priority 1","One flagship deliverable for the month (e.g., ICP one-pagers, partner kit, playbook)"],["Priority 2","One running system (lead routing, digest, nurture) kept healthy"],["Priority 3","One learning goal (interviews done, objections captured)"]];
-const WS=[["Month 1","Good lead definition, partner and lead audit findings"],["Month 2","ICPs, segments, value proposition and messaging"],["Month 3","Lifecycle stages, scoring, routing, SLAs"],["Month 4","Partner kits and platform positioning (Milestone, Nx, Genetec)"],["Month 5","Automation review: what works, what to stop"],["Month 6","Results, learning, next-half roadmap"]];
 function wk(){app.innerHTML=`<div class="panel"><h2>Weekly rhythm</h2><div class="sub">Each day has one theme, so context switching is limited. Roughly 60 percent of working time is protected deep work. The weekly team meeting and workshop is fixed at 1.5 hours.</div>
 <h4 style="color:var(--ac);margin:0 0 8px;font-size:13px;text-transform:uppercase">Three weekly priorities</h4><div class="pr">${PRI.map(p=>`<div class="prc"><b>${p[0]}</b><br>${p[1]}</div>`).join('')}</div>
 <h4 style="color:var(--ac);margin:22px 0 8px;font-size:13px;text-transform:uppercase">A typical week</h4>
@@ -155,12 +89,6 @@ function wk(){app.innerHTML=`<div class="panel"><h2>Weekly rhythm</h2><div class
 <h4 style="color:var(--ac);margin:22px 0 8px;font-size:13px;text-transform:uppercase">Weekly workshop topics (Tuesday, 1.5 h = 30 min sync + 60 min workshop)</h4>
 <div class="pr">${WS.map(p=>`<div class="prc"><b>${p[0]}</b><br>${p[1]}</div>`).join('')}</div>
 <div class="note">Event weeks swap the Thursday block for event preparation or follow-up. Urgent partner or sales requests go into a fixed daily 30-minute buffer, not into deep-work blocks.</div></div>`}
-const Q=[
-["Budget and approvals",[["What is the yearly marketing budget, and how is it split (programs, events, tools, partners, content)?","Sets what is realistic for six months"],["How is spend approved: who signs off, at what thresholds, how long does it take?","Affects how fast events and campaigns can move"],["Is budget already committed (events, agencies, tools)?","Avoids planning around money that is spoken for"],["Is there budget for Clay, Apollo, Make.com and an email tool, or are tools approved case by case?","Determines the automation roadmap"]]],
-["Ownership and team",[["Who owns partner relationships today: sales, a partner manager, leadership?","Clarifies who I work with on the partner motion"],["Who is the admin of Pipedrive, and who can change fields, stages and automations?","Needed before building lead routing"],["Can I use freelancers or an agency for design, video or copy?","Shapes what I do myself vs. outsource"],["Who reviews technical claims, and how fast?","Sets the content turnaround"]]],
-["Leads and sales",[["How are leads handled today and who follows up?","Baseline for the playbook"],["What is the current sales process and average cycle for partner-sourced vs. direct deals?","Defines stages and SLAs"],["Is there a partner program, deal registration or margin structure?","Needed for partner-led messaging"],["Do we have win/loss notes or customer lists for interviews?","Evidence for ICPs"]]],
-["Goals and measurement",[["What does success look like at 6 and 12 months (pipeline, leads, partner activation)?","Aligns the plan with expectations"],["How often and in what format should I report, and to whom?","Sets the dashboard"],["What are the top 3 markets or verticals leadership wants to grow?","Narrows the ICP workshop"]]],
-["Brand, legal and AI",[["Are there brand guidelines and an approval flow for public content and executive posts?","Prevents rework"],["Are there company rules on AI tools, customer data and call recording?","Required before the AI workflows"],["Can we name competitors and customers in public content?","Affects battle cards and case studies"]]]];
 let UQ=[];
 function q(){app.innerHTML=`<div class="qp"><h2 style="margin:0 0 4px">Questions I would ask in the first conversations</h2><div class="sub">Answers shape the budget, tools and priorities in this plan.</div>${Q.map(g=>`<div class="qg"><h4>${g[0]}</h4>${g[1].map(x=>`<div class="qi">${x[0]}<small>Why: ${x[1]}</small></div>`).join('')}</div>`).join('')}<div class="qg"><h4>Your additions</h4><div id="uq">${UQ.map(x=>`<div class="qi">${x}</div>`).join('')}</div></div><div class="qadd"><input id="qin" placeholder="Add a question..."><button onclick="addQ()">Add</button></div></div>`}
 function addQ(){const v=document.getElementById('qin').value.trim();if(v){UQ.push(v);q()}}
