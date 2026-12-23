@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CVEDIA - First 6 Months: Marketing Motions</title>
+<style>
+:root{--bg:#0A1626;--card:#07233B;--line:#1E3A5F;--tx:#EBEEF1;--mu:#8B949E;--ac:#00A3FF;--brand:#1257CA}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx)}
+header{padding:28px 40px;border-bottom:1px solid var(--line);background:linear-gradient(120deg,#0A1626 35%,#1257CA)}
+h1{margin:0 0 6px;font-size:26px}header p{margin:0;color:var(--mu)}
+nav{display:flex;gap:8px;padding:14px 40px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav button{background:var(--card);color:var(--tx);border:1px solid var(--line);padding:9px 16px;border-radius:8px;cursor:pointer;font-size:14px}
+nav button.on{background:var(--brand);color:#FFFFFF;border-color:var(--ac);font-weight:600}
+main{padding:28px 40px;max-width:1300px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:16px;cursor:pointer;transition:.15s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac);box-shadow:0 0 0 1px var(--ac),0 8px 24px rgba(0,163,255,.18)}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0;color:var(--mu);font-size:13px;line-height:1.45}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;background:#0A1626;border:1px solid var(--line);color:#C9D1D9;margin:8px 6px 0 0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin-top:20px}
+.panel h2{margin:0 0 4px}.sub{color:var(--mu);margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.cols h4{margin:0 0 8px;color:var(--ac);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+ul{margin:0;padding-left:18px;line-height:1.6;font-size:14px}
+.wf{background:#0A1626;border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:10px;cursor:pointer}
+.wf h5{margin:0;font-size:14px}.wf .st{display:none;margin-top:10px}.wf.open .st{display:block}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.step{background:#0A1626;border:1px solid var(--line);padding:6px 10px;border-radius:6px;font-size:12px}
+.step.tool{background:#0b3a5c;border-color:#00A3FF}.step.human{background:#0A1626;border:1px dashed #C9D1D9}
+.arr{color:var(--mu)}
+.tl{display:grid;grid-template-columns:200px repeat(6,1fr);gap:4px;align-items:center;font-size:12px}
+.tl .h{color:var(--mu);text-align:center}.tl .n{padding:6px 0}
+.bar{height:22px;border-radius:5px;opacity:1;font-size:10px;padding:3px 6px;color:#06101c;font-weight:600;white-space:nowrap;overflow:hidden}
+.empty{background:#0A1626;height:22px;border-radius:5px}
+.legend{font-size:12px;color:var(--mu);margin:10px 0}.legend span{margin-right:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.back{background:none;border:1px solid var(--line);color:var(--tx);padding:6px 12px;border-radius:6px;cursor:pointer;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mu);font-weight:600}
+.note{font-size:12px;color:var(--mu);margin-top:18px}
+.dl{display:flex;flex-direction:column;gap:8px}.dr{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;background:#0A1626;border:1px solid var(--line);border-radius:8px;padding:12px;cursor:pointer}.dr:hover{border-color:var(--ac)}.dt{color:var(--ac);font-weight:700}.pill{display:inline-block;color:#06101c;font-weight:700;font-size:11px;border-radius:12px;padding:2px 8px;margin-left:4px}.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.wd{background:#0A1626;border:1px solid var(--line);border-radius:8px;padding:12px}.p1{background:#1257CA;color:#fff}.p2{background:#00A3FF;color:#04141f}.p3{background:#C9D1D9;color:#0A1626}
+.ph{display:inline-flex;align-items:center;gap:6px;margin-right:16px;font-size:12px;color:var(--mu)}.ph i{width:14px;height:10px;border-radius:3px;display:inline-block}
+nav button.q{border-color:#ea013a;color:#ea013a}nav button.q.on{background:#ea013a;color:#fff;border-color:#ea013a}
+.qp{background:var(--card);border:2px solid #ea013a;border-radius:12px;padding:24px;margin-top:0}
+.qg{margin-top:18px}.qg h4{color:#ea013a;margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.qi{background:#0A1626;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px;font-size:14px}
+.qi small{display:block;color:var(--mu);margin-top:3px;font-size:12px}
+.qadd{display:flex;gap:8px;margin-top:20px}.qadd input{flex:1;background:#0A1626;border:1px solid var(--line);color:var(--tx);padding:10px;border-radius:8px}
+.qadd button{background:#ea013a;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer}
+.wgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}@media(max-width:900px){.wgrid{grid-template-columns:1fr}}
+.wcol{background:#0A1626;border:1px solid var(--line);border-radius:10px;padding:12px}.wcol h5{margin:0 0 2px;font-size:15px}
+.wth{color:var(--ac);font-size:12px;margin-bottom:10px}.blk{border:1px solid var(--line);border-radius:6px;padding:8px;margin-bottom:6px;font-size:12px;background:var(--card)}
+.blk b{display:block;color:var(--tx);margin-bottom:2px}.blk.deep{border-color:var(--ac)}.blk.team{border:1px dashed #C9D1D9}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.prc{background:#0A1626;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px}.prc b{color:var(--ac)}
+.pill{background:#1E3A5F!important;color:#EBEEF1!important}</style></head><body>
+<header><h1><span style="color:var(--ac)">CVEDIA</span> &middot; first 6 months as the first marketer</h1>
+<p>Seven motions that run in parallel and feed each other. Click anything to explore. All tools and workflows are proposals, human-in-the-loop by design.</p></header>
+<nav id="nav"></nav><main id="app"></main>
+<script>
+const M=[
+{id:0,n:"Foundation: ICP, messaging, lead playbook",c:"#475569",s:"One shared definition of a good lead, a segment, and a message.",
+ tl:[[1,3,"Listen + define + playbook"],[4,6,"Refine from data"]],
+ del:["Lead and partner audit (12 months of leads, source, outcome)","ICPs for partners and for end users, 2-3 priority segments","Value proposition + messaging house by ICP","Lead playbook: lifecycle stages, scoring, routing, SLAs, rejection reasons"],
+ ws:["Workshop 1: What is a good lead?","Workshop 2: ICP and priority segments","Workshop 3: Value proposition and messaging","Workshop 4: Lifecycle rules with sales"],
+ kpi:["Agreed definitions signed off by sales, product, leadership","% leads with a defined owner and stage"],
+ wf:["lead","enrich"]},
+{id:1,n:"Partner-led motion",c:"#00b42a",s:"Make integrators, distributors and VMS partners able to sell CVEDIA without us in the room.",
+ tl:[[1,2,"Audit + tiers"],[3,4,"Kits + onboarding"],[5,6,"Co-marketing"]],
+ del:["Partner tiers: strategic / active / long-tail","Onboarding path: what we do, who to sell to, how to demo, how to register a deal","Enablement kit per ICP and per platform (Milestone, Nx, Genetec)","Proof-of-concept template: test on the customer's own footage","Co-marketing calendar with top partners"],
+ ws:["Partner advisory call (4-6 partners) before launch","Sales + support session on partner questions"],
+ kpi:["Pipeline from top-tier partners","Partners using the kit in a deal","Time to first deal for new partners"],
+ wf:["partner","lead"]},
+{id:2,n:"Content and sales enablement engine (AI)",c:"#2c60ff",s:"Create once, reuse everywhere; AI drafts, a human directs and checks.",
+ tl:[[1,2,"Core assets"],[3,4,"Battle cards, decks"],[5,6,"AI repurposing flow"]],
+ del:["Spec sheets, brochures, web pages, demo videos for software and AI appliances (VMS plugins for Milestone XProtect, Nx Witness, Hanwha WAVE; AI Appliance; CVEDIA-RT SDK)","Story asset: 'Proactive + reactive' - synthetic data prepares models, active learning (report, retrain, redeploy in days) closes the loop","Case studies from customer interviews","Battle cards and pitch decks","Message library and brand voice guide used as AI context"],
+ ws:["Engineer review slot: fast accuracy check on all technical claims"],
+ kpi:["Assets per month vs. reuse rate","Sales/partner use of assets","Time from interview to published asset"],
+ wf:["content","meeting"]},
+{id:3,n:"Demand generation and lead ops",c:"#00A3FF",s:"Campaigns that bring qualified leads and follow them through the CRM with sales.",
+ tl:[[2,3,"Scoring + routing"],[4,5,"Campaigns + nurture"],[5,6,"Automation"]],
+ del:["Campaigns per ICP with one offer each (e.g., false-alarm audit on your own footage)","Nurture sequences by ICP and partner tier","Scoring: fit vs. engagement, reviewed against real conversions","Funnel and SLA dashboard"],
+ ws:["Monthly lead-quality review with sales (rejected leads)"],
+ kpi:["Speed to first touch","Lead to qualified rate","Pipeline created by source and partner"],
+ wf:["lead","intent","enrich"]},
+{id:4,n:"Events: ISC West, GSX, Intersec, webinars",c:"#ea013a",s:"Every event turns into pipeline, not just badge scans.",
+ tl:[[1,2,"Calendar + budget"],[3,4,"Prep + assets"],[5,6,"Follow-up engine"]],
+ del:["Event calendar with goals, budget, target accounts and partners","Booth assets, demo flow, appliance showcase","Pre-event outreach to target accounts and partners","Follow-up playbook: same-week email, task for owner, 30-day nurture"],
+ ws:["Pre-event briefing with sales and partners","Post-event debrief: leads, quality, lessons"],
+ kpi:["Meetings booked before the event","Leads to qualified to pipeline","Cost per qualified lead"],
+ wf:["event","lead"]},
+{id:5,n:"Digital, social and thought leadership",c:"#1257CA",s:"Own the voice: LinkedIn (including executive), website, SEO, email.",
+ tl:[[1,2,"Web + SEO audit"],[2,4,"LinkedIn + exec voice"],[4,6,"Email + SEO cadence"]],
+ del:["Website and SEO audit; fix top pages for integrators and end users","Executive LinkedIn programme: 2-3 posts a week from real insights","Email newsletter for partners and integrators","Short video clips and carousels from demos and case studies"],
+ ws:["Executive voice session: capture opinions and stories"],
+ kpi:["Qualified inbound from organic and social","Partner/integrator audience growth","Engagement from target accounts"],
+ wf:["meeting","content"]},
+{id:6,n:"Competitive and market intelligence",c:"#8B949E",s:"Know what Milestone, Nx and AI-native vendors are doing, and tell sales and product.",
+ tl:[[1,1,"Baseline"],[2,6,"Weekly digest to sales and product"]],
+ del:["Battle cards: Milestone/BriefCam, Nx AI Manager, Spot AI, Ambient.ai and others","Positioning map and update cadence","Partner-dependency view: where partners are also competitors"],
+ ws:["Quarterly positioning review with product and sales"],
+ kpi:["Battle-card use in deals","Win/loss notes captured","Positioning changes shipped"],
+ wf:["intel"]},
+{id:7,n:"Customer and internal listening",c:"#C9D1D9",s:"Hear the problems first; use customers' own words in messaging.",
+ tl:[[1,2,"Interviews R1-2"],[4,4,"Partner panel"],[6,6,"R3 + review"]],
+ del:["8-10 internal interviews (sales, product, support)","10-12 partner and end-user interviews","Insight library tagged by ICP and objection","Round 3 re-interviews on the new kits and process"],
+ ws:["Workshop 6: Results review and next-half roadmap"],
+ kpi:["Interviews completed","Quotes and objections used in assets"],
+ wf:["meeting"]}
+];
+const W={
+lead:{t:"Lead capture, scoring and routing",d:"Every lead gets enriched, scored and routed to an owner within the SLA.",
+ s:[["Form / event / partner referral","n"],["Make.com scenario","t"],["Enrich (Clay + Apollo)","t"],["Score: fit + engagement","t"],["Pipedrive person, org, deal + owner","t"],["Rep task + SLA alert","t"],["Rejection reason feeds scoring","h"]],
+ note:"Partner-sourced leads are tagged with the partner and checked against deal registration before routing, to avoid ownership conflicts."},
+enrich:{t:"Enrichment waterfall",d:"Fill missing data without manual research.",
+ s:[["New contact / account","n"],["Clay table","t"],["Apollo: contacts, titles, emails","t"],["Fallback providers","t"],["Classify: partner type / vertical","t"],["Write back to Pipedrive","t"],["Review low-confidence rows","h"]],
+ note:"Clay orchestrates enrichment; Apollo is one data source inside it. Data privacy and consent rules (GDPR) are checked before outreach."},
+intent:{t:"Intent-signal outreach",d:"Spot target accounts and partners showing buying signals and draft relevant outreach.",
+ s:[["Weekly schedule","n"],["Signals: hiring, tenders, news, funding, tech changes","t"],["Clay scoring","t"],["LLM writes a signal card + angle","t"],["Human reviews and edits","h"],["Email tool sequence / LinkedIn task","t"],["Replies tracked in Pipedrive","t"]],
+ note:"AI drafts and prioritises; a human approves every message before it is sent."},
+meeting:{t:"Sales and customer meeting insights",d:"Turn conversations into objections, quotes and post ideas.",
+ s:[["Call recording + transcript","n"],["LLM extracts: pain points, objections, competitors, wording","t"],["Tag by ICP","t"],["Insight library","t"],["Post and case-study ideas","t"],["Human picks and edits","h"],["Draft LinkedIn / asset","t"]],
+ note:"Recording requires consent from participants. Customer names and sensitive details are removed before anything is published."},
+content:{t:"Content creation and repurposing",d:"One approved source becomes many assets.",
+ s:[["Brief","h"],["LLM drafts using message library + brand voice","t"],["Fact-check against product docs","t"],["Engineer review","h"],["Variants: sheet, post, email, carousel","t"],["Design in Canva / Figma","t"],["Publish + log in Make.com","t"]],
+ note:"Quality checks at brief, source and final stages. AI supports production; a person is responsible for what is published."},
+partner:{t:"Partner enablement and deal registration",d:"Partners get what they need and registered deals stay visible.",
+ s:[["Partner joins","n"],["Onboarding sequence","t"],["Kit delivered by tier","t"],["Deal registration form","t"],["Pipedrive deal + owner alert","t"],["Status update back to partner","t"],["Quarterly partner review","h"]],
+ note:"Tiering decides how much attention and co-marketing a partner gets."},
+event:{t:"Event follow-up engine",d:"Leads from ISC West, GSX, Intersec and webinars move fast.",
+ s:[["Badge scan / meeting notes","n"],["Import + dedupe","t"],["Enrich (Clay/Apollo)","t"],["Segment by ICP","t"],["Same-week email + rep task","t"],["30-day nurture","t"],["Debrief on lead quality","h"]],
+ note:"Everything is tagged by event so cost per qualified lead can be measured."},
+intel:{t:"Competitive digest",d:"A weekly note for sales and product.",
+ s:[["Monitor sites, press, release notes, job posts","n"],["Make.com collects changes","t"],["LLM summarises + flags impact","t"],["Human edits","h"],["Digest to sales / product channel","t"],["Update battle cards","t"]],
+ note:"Sources are logged so claims can be checked."}
+};
+const T=[
+["CRM","Pipedrive (confirmed CVEDIA CRM)","Single source of truth: persons, organisations, deals; partner label on every record"],
+["Clay","Enrichment and signal orchestration","Waterfall enrichment, scoring, signal cards"],
+["Apollo","Contact and company data","Source inside Clay; prospecting lists"],
+["Make.com","Workflow automation","Connects forms, CRM, Clay, email, LLM, Slack"],
+["Email automation","Nurture and outreach sequences","Partner onboarding, event follow-up, newsletters"],
+["LLM (Claude or similar)","Drafting, summarising, classifying","Content, signal cards, meeting insights, digests"],
+["Meeting recorder","Transcripts of sales calls","Input for the insight library"],
+["Canva / Figma","Design","Sheets, decks, carousels, simple video"]];
+const nav=document.getElementById('nav'),app=document.getElementById('app');
+const tabs=[["Overview","ov"],["Timeline","tl"],["Weekly rhythm","wk"],["Questions","q"],["Automation map","au"],["Tool stack","tk"]];
+let tab="ov";
+function renderNav(){nav.innerHTML="";tabs.forEach(([l,k])=>{const b=document.createElement('button');b.textContent=l;b.className=(k==='q'?'q ':'')+(k===tab?'on':'');b.onclick=()=>{tab=k;render()};nav.appendChild(b)})}
+function wfHTML(k,open){const w=W[k];return `<div class="wf ${open?'open':''}" onclick="this.classList.toggle('open')"><h5>${w.t}</h5><div style="color:var(--mu);font-size:12px;margin-top:3px">${w.d}</div><div class="st"><div class="steps">${w.s.map((x,i)=>`<span class="step ${x[1]=='t'?'tool':x[1]=='h'?'human':''}">${x[0]}</span>${i<w.s.length-1?'<span class="arr">&rarr;</span>':''}`).join('')}</div><div class="note">${w.note}</div></div></div>`}
+function legend(){return `<div class="legend"><span><i class="dot" style="background:#0A1626;border:1px solid #1E3A5F"></i>trigger / input</span><span><i class="dot" style="background:#0b3a5c;border:1px solid #00A3FF"></i>automated / AI step</span><span><i class="dot" style="background:#0A1626;border:1px dashed #C9D1D9"></i>human review</span></div>`}
+function ov(){app.innerHTML=`<div class="grid">${M.map(m=>`<div class="card" onclick="detail(${m.id})"><h3>${m.n}</h3><p>${m.s}</p>${m.wf.map(k=>`<span class="tag">${W[k].t}</span>`).join('')}</div>`).join('')}</div><div class="note">Click a motion for deliverables, workshops, automations and KPIs. Motion 0 feeds all the others.</div>`}
+function detail(id){const m=M[id];app.innerHTML=`<button class="back" onclick="render()">&larr; All motions</button><div class="panel" style="border:2px solid var(--ac)"><h2>${m.n}</h2><div class="sub">${m.s}</div>
+<div class="cols"><div><h4>Deliverables</h4><ul>${m.del.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>Workshops / listening</h4><ul>${m.ws.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>KPIs</h4><ul>${m.kpi.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+<h4 style="color:var(--ac);margin:22px 0 4px;font-size:13px;text-transform:uppercase">Automation and AI workflows (click to expand)</h4>${legend()}${m.wf.map(k=>wfHTML(k,true)).join('')}</div>`;window.scrollTo(0,0)}
+function tl(){let h=`<div class="panel"><h2>6-month timeline</h2><div class="sub">Motions overlap on purpose; the foundation starts first. Colour shows the phase, not the motion.</div><div style="margin-bottom:12px"><span class="ph"><i class="p1"></i>Phase 1: Listen and define</span><span class="ph"><i class="p2"></i>Phase 2: Build and enable</span><span class="ph"><i class="p3"></i>Phase 3: Automate and scale</span></div><div class="tl"><div></div>${[1,2,3,4,5,6].map(i=>`<div class="h">Month ${i}</div>`).join('')}`;
+M.forEach(m=>{h+=`<div class="n" style="cursor:pointer" onclick="detail(${m.id})">${m.n}</div>`;let c=1;const bars=[...m.tl].sort((a,b)=>a[0]-b[0]);bars.forEach(b=>{while(c<b[0]){h+=`<div class="empty"></div>`;c++}const span=b[1]-b[0]+1;h+=`<div class="bar ${b[0]<=2?"p1":b[0]<=4?"p2":"p3"}" style="grid-column:span ${span}">${b[2]}</div>`;c=b[1]+1});while(c<=6){h+=`<div class="empty"></div>`;c++}});
+app.innerHTML=h+`</div></div>`}
+function au(){app.innerHTML=`<div class="panel"><h2>Automation and AI workflows</h2><div class="sub">Built after the playbook defines the rules; every customer-facing output has a human check.</div>${legend()}${Object.keys(W).map(k=>wfHTML(k,false)).join('')}</div>`}
+function tk(){app.innerHTML=`<div class="panel"><h2>Proposed tool stack</h2><div class="sub">Final choices depend on existing CVEDIA systems and budget.</div><table><tr><th>Tool</th><th>Role</th><th>Used for</th></tr>${T.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table><div class="note">Pipedrive is CVEDIA's CRM. Email tool, meeting recorder and design tools are proposals to confirm.</div></div>`}
+
+
+const WEEK=[
+{d:"Monday",t:"Plan + lead ops",b:[["09:00","Weekly planning, dashboard, SLA check","","0,3"],["10:00","Deep work: playbook, routing, automations","deep","0,3"],["14:00","Sales follow-up: rejected leads, routing fixes","","3"]]},
+{d:"Tuesday",t:"Team + partners",b:[["10:00-11:30","Team meeting + workshop (1.5 h)","team","0"],["13:00","Partner calls, deal registration","","1"],["15:00","Partner kit work","deep","1"]]},
+{d:"Wednesday",t:"Content day",b:[["09:00","Deep work: drafts with AI, case studies, spec sheets","deep","2,5"],["13:00","Engineer fact-check slot, edits, publish","","2"],["15:30","Schedule posts and emails","","5"]]},
+{d:"Thursday",t:"Listening + events",b:[["09:30","Customer / partner interviews, call review","","7"],["11:30","Insights to library and post ideas","","7,5"],["14:00","Event or campaign block (alternates)","deep","4,3"]]},
+{d:"Friday",t:"Intel + review",b:[["09:30","Competitive digest, battle card update","","6"],["11:00","Reporting and retro: what worked","","0,3"],["13:30","Plan next week, set 3 priorities","","0"]]}];
+const PRI=[["Priority 1","One flagship deliverable for the month (e.g., ICP one-pagers, partner kit, playbook)"],["Priority 2","One running system (lead routing, digest, nurture) kept healthy"],["Priority 3","One learning goal (interviews done, objections captured)"]];
+const WS=[["Month 1","Good lead definition, partner and lead audit findings"],["Month 2","ICPs, segments, value proposition and messaging"],["Month 3","Lifecycle stages, scoring, routing, SLAs"],["Month 4","Partner kits and platform positioning (Milestone, Nx, Genetec)"],["Month 5","Automation review: what works, what to stop"],["Month 6","Results, learning, next-half roadmap"]];
+function wk(){app.innerHTML=`<div class="panel"><h2>Weekly rhythm</h2><div class="sub">Each day has one theme, so context switching is limited. Roughly 60 percent of working time is protected deep work. The weekly team meeting and workshop is fixed at 1.5 hours.</div>
+<h4 style="color:var(--ac);margin:0 0 8px;font-size:13px;text-transform:uppercase">Three weekly priorities</h4><div class="pr">${PRI.map(p=>`<div class="prc"><b>${p[0]}</b><br>${p[1]}</div>`).join('')}</div>
+<h4 style="color:var(--ac);margin:22px 0 8px;font-size:13px;text-transform:uppercase">A typical week</h4>
+<div class="legend"><span><i class="dot" style="background:#0A1626;border:1px solid #00A3FF"></i>deep work</span><span><i class="dot" style="background:#0A1626;border:1px dashed #C9D1D9"></i>team meeting + workshop</span><span><i class="dot" style="background:#07233B;border:1px solid #1E3A5F"></i>other</span></div>
+<div class="wgrid">${WEEK.map(c=>`<div class="wcol"><h5>${c.d}</h5><div class="wth">${c.t}</div>${c.b.map(x=>`<div class="blk ${x[2]}" onclick="detail(${x[3].split(',')[0]})" style="cursor:pointer"><b>${x[0]}</b>${x[1]}<div style="margin-top:5px">${x[3].split(',').map(i=>`<span class="pill" style="display:inline-block;font-size:10px;border-radius:10px;padding:1px 7px;margin-right:3px">${M[i].n.split(':')[0].split(' and ')[0]}</span>`).join('')}</div></div>`).join('')}</div>`).join('')}</div>
+<h4 style="color:var(--ac);margin:22px 0 8px;font-size:13px;text-transform:uppercase">Weekly workshop topics (Tuesday, 1.5 h = 30 min sync + 60 min workshop)</h4>
+<div class="pr">${WS.map(p=>`<div class="prc"><b>${p[0]}</b><br>${p[1]}</div>`).join('')}</div>
+<div class="note">Event weeks swap the Thursday block for event preparation or follow-up. Urgent partner or sales requests go into a fixed daily 30-minute buffer, not into deep-work blocks.</div></div>`}
+const Q=[
+["Budget and approvals",[["What is the yearly marketing budget, and how is it split (programs, events, tools, partners, content)?","Sets what is realistic for six months"],["How is spend approved: who signs off, at what thresholds, how long does it take?","Affects how fast events and campaigns can move"],["Is budget already committed (events, agencies, tools)?","Avoids planning around money that is spoken for"],["Is there budget for Clay, Apollo, Make.com and an email tool, or are tools approved case by case?","Determines the automation roadmap"]]],
+["Ownership and team",[["Who owns partner relationships today: sales, a partner manager, leadership?","Clarifies who I work with on the partner motion"],["Who is the admin of Pipedrive, and who can change fields, stages and automations?","Needed before building lead routing"],["Can I use freelancers or an agency for design, video or copy?","Shapes what I do myself vs. outsource"],["Who reviews technical claims, and how fast?","Sets the content turnaround"]]],
+["Leads and sales",[["How are leads handled today and who follows up?","Baseline for the playbook"],["What is the current sales process and average cycle for partner-sourced vs. direct deals?","Defines stages and SLAs"],["Is there a partner program, deal registration or margin structure?","Needed for partner-led messaging"],["Do we have win/loss notes or customer lists for interviews?","Evidence for ICPs"]]],
+["Goals and measurement",[["What does success look like at 6 and 12 months (pipeline, leads, partner activation)?","Aligns the plan with expectations"],["How often and in what format should I report, and to whom?","Sets the dashboard"],["What are the top 3 markets or verticals leadership wants to grow?","Narrows the ICP workshop"]]],
+["Brand, legal and AI",[["Are there brand guidelines and an approval flow for public content and executive posts?","Prevents rework"],["Are there company rules on AI tools, customer data and call recording?","Required before the AI workflows"],["Can we name competitors and customers in public content?","Affects battle cards and case studies"]]]];
+let UQ=[];
+function q(){app.innerHTML=`<div class="qp"><h2 style="margin:0 0 4px">Questions I would ask in the first conversations</h2><div class="sub">Answers shape the budget, tools and priorities in this plan.</div>${Q.map(g=>`<div class="qg"><h4>${g[0]}</h4>${g[1].map(x=>`<div class="qi">${x[0]}<small>Why: ${x[1]}</small></div>`).join('')}</div>`).join('')}<div class="qg"><h4>Your additions</h4><div id="uq">${UQ.map(x=>`<div class="qi">${x}</div>`).join('')}</div></div><div class="qadd"><input id="qin" placeholder="Add a question..."><button onclick="addQ()">Add</button></div></div>`}
+function addQ(){const v=document.getElementById('qin').value.trim();if(v){UQ.push(v);q()}}
+function render(){renderNav();({ov,tl,wk,au,tk,q})[tab]()}
+render();
+</script></body></html>
